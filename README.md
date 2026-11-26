@@ -1,6 +1,7 @@
 Hello! My name is Andrei and I've been programming since `2014`!
 
 ## Favorite Projects of Mine
+- 🚲 [One Day of Cycling in London](https://londoncycling.andreithuler.com/)
 - 🚌 [UChicago Shuttle Tracking](https://uchicagoshuttles.com)
 - ✂️ [CGP Grey Rock Paper Scissors](https://andreithuler.com/cgp-grey-rock-paper-scissors/)
 
