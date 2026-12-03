@@ -1,6 +1,6 @@
 Hello! My name is Andrei and I've been programming since `2014`!
 
-[![@athuler's GitHub Wrapped 2026](https://git-wrapped.com/api/github/wrapped-card?username=athuler&theme=0)](https://github.com/athuler)
+[![@athuler's GitHub Wrapped 2026](https://git-wrapped.com/api/github/wrapped-card?username=athuler&theme=0)](https://git-wrapped.com/profiles/athuler)
 
 ## Favorite Projects of Mine
 - 🚲 [One Day of Cycling in London](https://londoncycling.andreithuler.com/)
